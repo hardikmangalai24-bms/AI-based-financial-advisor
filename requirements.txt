@@ -1,0 +1,9 @@
+mftool
+yfinance
+streamlit
+plotly
+PyGithub
+rich
+python-dotenv
+pandas
+numpy
