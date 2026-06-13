@@ -78,9 +78,6 @@ FinSage/
 | Liquid | HDFC, SBI, Axis, Kotak | Low |
 | Debt | HDFC, ICICI, Axis, SBI | Low-Moderate |
 
-## ⚠️ Disclaimer
-
-This is AI-generated analysis for educational purposes only. It is **not** SEBI-registered investment advice. Always consult a certified financial advisor before making investment decisions.
 
 ## 📄 License
 
